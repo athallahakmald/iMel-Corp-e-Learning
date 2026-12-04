@@ -1,0 +1,6 @@
+{
+  "name": "iLearn by iMel Corp.",
+  "description": "Integrated Learning & Development Portal with role-based dashboards, course catalog, live monitoring, analytics, and AI Learning Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

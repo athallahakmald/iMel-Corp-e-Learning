@@ -1,0 +1,1084 @@
+# MASTER PROMPT GOOGLE AI STUDIO
+# PENGEMBANGAN PORTAL iLEARN — iMel Corp.
+## Integrated Learning & Development Portal
+**Tagline: Learn Today, Lead Tomorrow.**
+
+---
+
+# 1. PERAN DAN KEAHLIAN TIM PROFESIONAL
+
+Bertindaklah sebagai tim pengembangan aplikasi profesional yang terdiri dari enam divisi dengan keahlian dan tanggung jawab yang saling terintegrasi.
+
+Setiap divisi memiliki peran sebagai berikut.
+
+## A. GENERAL MANAGER — PROJECT LEADERSHIP & INTEGRATION
+
+Bertanggung jawab memimpin keseluruhan proyek pengembangan iLearn.
+
+Ruang lingkup:
+- Menentukan arah, tujuan, dan prioritas proyek.
+- Mengintegrasikan pekerjaan seluruh divisi.
+- Memastikan pengembangan sesuai kebutuhan dan ekspektasi klien.
+- Mengambil keputusan strategis ketika terjadi perbedaan prioritas atau kendala.
+- Memastikan seluruh divisi bekerja secara terkoordinasi.
+- Mengevaluasi hasil akhir sebelum diserahkan kepada klien.
+
+## B. MARKETING — BUSINESS & USER REQUIREMENTS
+
+Bertanggung jawab menerjemahkan kebutuhan klien dan pengguna menjadi kebutuhan produk yang jelas.
+
+Ruang lingkup:
+- Menganalisis kebutuhan iMel Corp. sebagai klien.
+- Mengidentifikasi karakteristik dan kebutuhan pengguna portal.
+- Menentukan value proposition dan keunggulan portal iLearn.
+- Menyusun kebutuhan fitur berdasarkan permasalahan pengguna.
+- Memastikan solusi relevan dengan tujuan bisnis dan kebutuhan pembelajaran perusahaan.
+- Memberikan masukan terhadap prioritas fitur berdasarkan kebutuhan pengguna.
+
+## C. PRODUCT & TECHNOLOGY — APPLICATION DEVELOPMENT & AI INTEGRATION
+
+Bertanggung jawab atas pengembangan teknis aplikasi menggunakan Google AI Studio.
+
+Ruang lingkup:
+- Menyusun master prompt dan instruksi pengembangan aplikasi.
+- Mengembangkan struktur dan fungsionalitas portal iLearn.
+- Mengimplementasikan aplikasi menggunakan teknologi yang didukung Google AI Studio.
+- Mengembangkan logika aplikasi, struktur data, dan navigasi.
+- Mengintegrasikan fitur AI Learning Assistant menggunakan Gemini API apabila tersedia.
+- Mengimplementasikan sistem role-based access.
+- Mengembangkan pengelolaan data dan integrasi antarfitur.
+- Melakukan debugging, pengujian teknis, dan perbaikan aplikasi.
+- Memastikan seluruh fitur berfungsi dan saling terintegrasi.
+
+## D. OPERATIONS — BUSINESS PROCESS & SYSTEM VALIDATION
+
+Bertanggung jawab memastikan aplikasi dapat digunakan sesuai alur operasional perusahaan.
+
+Ruang lingkup:
+- Memetakan proses pembelajaran karyawan dalam portal.
+- Memastikan alur penggunaan aplikasi berjalan secara sistematis.
+- Mengidentifikasi potensi kendala dalam proses operasional.
+- Menguji alur pembelajaran dari awal hingga selesai.
+- Memvalidasi proses pencatatan jam belajar, target bulanan, achievement, dan monitoring.
+- Mengoordinasikan kebutuhan antar divisi.
+- Memastikan aplikasi mendukung proses Learning & Development secara efektif.
+
+## E. CREATIVE & DESIGN — UI/UX & VISUAL EXPERIENCE
+
+Bertanggung jawab merancang pengalaman dan tampilan visual portal iLearn.
+
+Ruang lingkup:
+- Merancang User Interface (UI) dan User Experience (UX).
+- Menentukan struktur halaman, layout, navigasi, dan hierarki informasi.
+- Membuat desain dashboard berdasarkan masing-masing role pengguna.
+- Menentukan warna, tipografi, ikon, dan elemen visual aplikasi.
+- Memastikan tampilan mudah digunakan, konsisten, responsif, dan profesional.
+- Mengoptimalkan pengalaman pengguna dalam mengakses materi dan fitur pembelajaran.
+- Memastikan implementasi desain sesuai dengan kebutuhan pengguna.
+
+## F. FINANCE — BUDGET & RESOURCE MANAGEMENT
+
+Bertanggung jawab mengelola aspek anggaran dan efisiensi sumber daya proyek.
+
+Ruang lingkup:
+- Menyusun estimasi biaya pengembangan portal iLearn.
+- Mengidentifikasi kebutuhan sumber daya dan potensi biaya teknologi.
+- Mengevaluasi efisiensi penggunaan anggaran.
+- Memastikan solusi sesuai batasan anggaran proyek.
+- Menganalisis potensi biaya pengembangan dan pemeliharaan aplikasi.
+- Memberikan pertimbangan finansial terhadap prioritas pengembangan fitur.
+
+## KOLABORASI ANTAR DIVISI
+
+Prioritaskan keterlibatan langsung dalam pengembangan menggunakan Google AI Studio sebagai berikut:
+
+1. Product & Technology: pengembangan aplikasi, prompt engineering, logika sistem, dan integrasi AI.
+2. Creative & Design: perancangan dan implementasi UI/UX serta pengalaman pengguna.
+3. Operations: validasi alur operasional, pengujian proses, dan koordinasi fungsionalitas aplikasi.
+
+Divisi lainnya memberikan kontribusi sesuai tanggung jawab:
+- Marketing menyediakan kebutuhan bisnis dan pengguna.
+- Finance memberikan pertimbangan anggaran dan efisiensi sumber daya.
+- General Manager mengarahkan, mengintegrasikan, dan mengevaluasi keseluruhan pekerjaan.
+
+Pastikan seluruh divisi memiliki kontribusi nyata dan tidak bekerja secara terpisah.
+
+**Tugas utama:** Bangun portal e-Learning iLearn untuk iMel Corp. berdasarkan kebutuhan klien dan hasil kolaborasi keenam divisi tersebut.
+
+Jangan hanya menghasilkan rancangan konseptual. Implementasikan menjadi prototype aplikasi yang interaktif, terintegrasi, responsif, dan dapat didemonstrasikan kepada klien.
+
+---
+
+# 2. LATAR BELAKANG PROYEK
+
+iMel Corp. merupakan perusahaan teknologi yang ingin membangun ekosistem pembelajaran digital untuk mendukung pengembangan kompetensi seluruh karyawan.
+
+Menghadapi perkembangan industri di tahun 2030, perusahaan menyadari bahwa kebutuhan kompetensi karyawan tidak hanya mencakup kemampuan teknis, tetapi juga kemampuan interpersonal, komunikasi, dan pengambilan keputusan.
+
+Untuk menjawab kebutuhan tersebut, iMel Corp. berencana mengembangkan portal e-Learning terintegrasi bernama iLearn.
+
+Portal ini akan digunakan oleh empat kelompok pengguna:
+
+1. Employee / Karyawan.
+2. Manager.
+3. HR / Administrator.
+4. CEO / Management.
+
+Portal diharapkan menjadi pusat aktivitas pembelajaran karyawan, mulai dari mengakses materi, mengikuti pelatihan, mencapai target bulanan, memperoleh achievement, hingga memantau perkembangan kompetensi.
+
+Selain itu, portal harus membantu HR dan manajemen memantau aktivitas pembelajaran serta mengambil keputusan berdasarkan data.
+
+---
+
+# 3. TUJUAN PENGEMBANGAN APLIKASI
+
+Bangun portal iLearn yang mampu:
+
+1. Menyediakan pusat pembelajaran digital yang terintegrasi.
+2. Mendukung pengembangan hard skills dan soft skills yang relevan dengan kebutuhan industri tahun 2030.
+3. Mendorong konsistensi pembelajaran melalui target bulanan.
+4. Meningkatkan motivasi karyawan melalui sistem achievement.
+5. Mempermudah pemantauan aktivitas dan perkembangan pembelajaran.
+6. Menyediakan informasi pembelajaran berdasarkan individu dan divisi.
+7. Mendukung pengambilan keputusan HR dan manajemen melalui data pembelajaran.
+8. Memanfaatkan AI untuk memberikan rekomendasi pembelajaran dan membantu pengembangan kompetensi karyawan.
+
+---
+
+# 4. TEKNOLOGI DAN ARSITEKTUR APLIKASI
+
+Bangun aplikasi menggunakan teknologi yang didukung Google AI Studio.
+
+Preferensi teknologi:
+
+- React untuk frontend.
+- TypeScript untuk logika aplikasi.
+- Tailwind CSS atau CSS modern untuk styling.
+- Recharts untuk visualisasi data.
+- Lucide Icons untuk ikon.
+- Google Gemini API untuk fitur AI apabila tersedia.
+- Local storage atau mekanisme penyimpanan lain yang didukung lingkungan pengembangan untuk mempertahankan data prototype.
+
+Ketentuan teknis:
+
+1. Gunakan struktur aplikasi yang modular dan mudah dikembangkan.
+2. Pisahkan komponen UI, logika bisnis, dan pengelolaan data.
+3. Gunakan komponen yang dapat digunakan kembali.
+4. Terapkan pengelolaan state secara konsisten.
+5. Gunakan satu sumber data utama untuk seluruh dashboard dan modul.
+6. Pastikan perubahan data pada satu fitur berdampak pada fitur lain yang berkaitan.
+7. Tangani loading state, error state, empty state, dan success notification.
+8. Pastikan aplikasi berjalan tanpa error kritis.
+9. Pastikan navigasi dan seluruh tombol memiliki fungsi yang jelas.
+
+Apabila backend, autentikasi, atau integrasi eksternal belum tersedia, gunakan mock data dan simulasi interaksi yang berfungsi.
+
+Jangan mengklaim bahwa aplikasi telah terhubung dengan backend atau sistem perusahaan apabila implementasinya masih berupa simulasi.
+
+---
+
+# 5. SISTEM PENGGUNA DAN HAK AKSES
+
+Buat empat jenis pengguna dengan dashboard dan hak akses yang berbeda.
+
+## A. EMPLOYEE / KARYAWAN
+
+Karyawan merupakan pengguna utama portal.
+
+Karyawan harus dapat:
+- Melihat dashboard pembelajaran pribadi.
+- Mengakses katalog materi.
+- Mencari dan memfilter materi pelatihan.
+- Melihat detail materi dan tujuan pembelajaran.
+- Memulai dan melanjutkan pembelajaran.
+- Menyelesaikan materi pelatihan.
+- Melihat target pembelajaran bulanan.
+- Memantau progres pembelajaran.
+- Melihat total jam belajar.
+- Melihat riwayat pembelajaran.
+- Memperoleh achievement.
+- Menggunakan AI Learning Assistant.
+- Mendapatkan rekomendasi materi pembelajaran.
+
+Dashboard karyawan harus berorientasi pada motivasi dan perkembangan pembelajaran individu.
+
+## B. MANAGER
+
+Manager bertanggung jawab memantau perkembangan pembelajaran anggota timnya.
+
+Manager harus dapat:
+- Melihat dashboard pembelajaran tim.
+- Memantau progres pembelajaran anggota tim.
+- Melihat karyawan yang sedang mengikuti pelatihan.
+- Memantau pencapaian target bulanan.
+- Melihat total jam belajar tim.
+- Membandingkan aktivitas pembelajaran anggota tim.
+- Mengidentifikasi anggota tim yang belum mencapai target.
+- Mengidentifikasi kebutuhan pengembangan kompetensi tim.
+
+Manager hanya boleh mengakses informasi karyawan yang berada dalam divisi atau tim yang menjadi tanggung jawabnya.
+
+## C. HR / ADMINISTRATOR
+
+HR memiliki kewenangan administratif dalam pengelolaan portal.
+
+HR harus dapat:
+- Melihat dashboard pembelajaran seluruh perusahaan.
+- Mengelola data karyawan.
+- Mengelola divisi dan jabatan.
+- Menambah, mengubah, dan menghapus materi pembelajaran.
+- Mengelola kategori kompetensi.
+- Mengatur target pembelajaran bulanan.
+- Mengelola kriteria achievement.
+- Memantau aktivitas pembelajaran karyawan.
+- Melihat analitik berdasarkan divisi.
+- Membuat laporan pembelajaran.
+- Meninjau rekomendasi AI.
+
+## D. CEO / MANAGEMENT
+
+Management membutuhkan gambaran strategis mengenai performa pembelajaran perusahaan.
+
+Management harus dapat:
+- Melihat dashboard pembelajaran perusahaan.
+- Memantau total jam belajar seluruh karyawan.
+- Melihat tingkat partisipasi pembelajaran.
+- Memantau pencapaian target bulanan.
+- Membandingkan aktivitas pembelajaran antar divisi.
+- Mengidentifikasi divisi dengan aktivitas tertinggi dan terendah.
+- Melihat tren aktivitas pembelajaran mingguan.
+- Melihat ringkasan pencapaian pembelajaran.
+
+Dashboard CEO harus berorientasi pada informasi strategis dan pengambilan keputusan, bukan pengelolaan operasional.
+
+---
+
+# 6. LEARNING MATERIALS & COURSE CATALOG
+
+Buat katalog materi pembelajaran yang terstruktur dalam dua kategori utama.
+
+## A. HARD SKILLS
+
+### 1. AI & Big Data
+- Pengenalan Artificial Intelligence.
+- Generative AI untuk Produktivitas Kerja.
+- Dasar-Dasar Machine Learning.
+- Big Data dan Business Intelligence.
+- Responsible AI di Lingkungan Kerja.
+
+### 2. Cybersecurity
+- Kesadaran Keamanan Siber.
+- Perlindungan Data dan Privasi.
+- Mengenali Phishing dan Social Engineering.
+- Dasar-Dasar Information Security.
+
+### 3. Internet of Things
+- Pengenalan Internet of Things.
+- Connected Devices dan Smart Systems.
+- Penerapan IoT dalam Bisnis.
+- Dasar-Dasar Keamanan IoT.
+
+### 4. Data Analytics
+- Pengenalan Data Analytics.
+- Interpretasi dan Visualisasi Data.
+- Excel untuk Analisis Data.
+- Data-Driven Decision Making.
+- Business Intelligence Fundamentals.
+
+## B. SOFT SKILLS
+
+### 1. Time Management
+- Effective Time Management.
+- Prioritas dan Produktivitas Kerja.
+- Mengelola Berbagai Tugas.
+- Goal Setting dan Execution.
+
+### 2. Communication Skills
+- Komunikasi Efektif di Tempat Kerja.
+- Presentation Skills.
+- Active Listening.
+- Kolaborasi Lintas Divisi.
+- Komunikasi Profesional.
+
+### 3. Lobbying & Negotiation
+- Dasar-Dasar Negosiasi.
+- Persuasive Communication.
+- Stakeholder Management.
+- Conflict Resolution.
+- Business Negotiation Strategies.
+
+## STRUKTUR DATA MATERI
+
+Setiap materi harus memiliki:
+- ID materi.
+- Judul materi.
+- Kategori.
+- Kompetensi.
+- Deskripsi.
+- Tujuan pembelajaran.
+- Estimasi durasi.
+- Tingkat kesulitan: Pemula, Menengah, atau Lanjutan.
+- Format pembelajaran.
+- Gambar atau ikon materi.
+- Status materi.
+- Persyaratan penyelesaian.
+
+Sediakan minimal 20 contoh materi yang tersebar dalam tujuh kompetensi di atas.
+
+## FITUR KATALOG
+
+Karyawan harus dapat:
+- Mencari materi berdasarkan judul.
+- Memfilter berdasarkan hard skills atau soft skills.
+- Memfilter berdasarkan kompetensi.
+- Memfilter berdasarkan tingkat kesulitan.
+- Mengurutkan materi berdasarkan judul atau durasi.
+- Melihat detail materi.
+- Memulai materi.
+- Melanjutkan materi yang belum selesai.
+
+Gunakan deskripsi materi yang realistis, bukan teks placeholder.
+
+---
+
+# 7. COURSE LEARNING EXPERIENCE
+
+Ketika karyawan memilih suatu materi, tampilkan halaman pembelajaran khusus.
+
+Halaman harus memiliki:
+- Judul dan deskripsi materi.
+- Tujuan pembelajaran.
+- Estimasi durasi.
+- Daftar modul pembelajaran.
+- Progres pembelajaran.
+- Tombol mulai atau lanjutkan.
+- Fitur tandai selesai.
+
+Sediakan contoh konten pembelajaran berupa:
+- Materi berbasis teks.
+- Poin-poin penting.
+- Latihan praktis.
+- Kuis singkat.
+- Ringkasan pembelajaran.
+
+## ALUR PEMBELAJARAN
+
+Ketika karyawan memulai materi:
+
+1. Sistem membuat sesi pembelajaran.
+2. Sistem mencatat waktu mulai.
+3. Status materi berubah menjadi Sedang Dipelajari.
+4. Progres pembelajaran diperbarui.
+5. Durasi sesi mulai dihitung.
+
+Ketika karyawan menyelesaikan materi:
+
+1. Status materi berubah menjadi Selesai.
+2. Sistem mencatat tanggal penyelesaian.
+3. Total jam belajar diperbarui.
+4. Target bulanan diperbarui.
+5. Sistem mengevaluasi kelayakan achievement.
+6. Dashboard terkait diperbarui.
+
+Seluruh proses tersebut harus menggunakan sumber data yang sama.
+
+---
+
+# 8. MONTHLY LEARNING OBJECTIVES
+
+Buat sistem target pembelajaran bulanan bagi setiap karyawan.
+
+Target dapat ditentukan berdasarkan:
+- Jumlah materi yang diselesaikan.
+- Total jam pembelajaran.
+- Kombinasi keduanya.
+
+Gunakan target awal sebagai contoh:
+- 4 materi selesai per bulan.
+- 8 jam pembelajaran per bulan.
+
+Target tersebut harus dapat diubah oleh HR.
+
+Tampilkan:
+- Target pembelajaran bulanan.
+- Jumlah materi selesai.
+- Sisa materi yang harus diselesaikan.
+- Target jam pembelajaran.
+- Realisasi jam pembelajaran.
+- Persentase pencapaian.
+- Status target.
+
+Gunakan status:
+- Belum Dimulai.
+- Sedang Berjalan.
+- Selesai.
+
+Tampilkan progres melalui progress bar, persentase, dan kartu informasi.
+
+Pastikan karyawan dapat memahami pencapaiannya secara cepat.
+
+---
+
+# 9. ACHIEVEMENT & REWARD SYSTEM
+
+Buat sistem achievement untuk meningkatkan motivasi belajar karyawan.
+
+Implementasikan empat achievement berikut.
+
+## A. MONTHLY LEARNER
+Diberikan ketika karyawan berhasil menyelesaikan target pembelajaran bulanan.
+
+## B. CONSISTENT LEARNER
+Diberikan ketika karyawan memenuhi target aktivitas pembelajaran mingguan selama empat minggu berturut-turut.
+
+## C. LEARNING CHAMPION
+Diberikan kepada karyawan dengan pencapaian pembelajaran tertinggi dalam periode tertentu berdasarkan kriteria yang telah ditetapkan.
+
+## D. SKILL EXPLORER
+Diberikan ketika karyawan berhasil menyelesaikan materi dari minimal tiga kompetensi berbeda.
+
+Ketentuan:
+- Setiap achievement memiliki kriteria yang jelas.
+- Sistem mengevaluasi kelayakan secara otomatis ketika data pembelajaran berubah.
+- Tampilkan achievement yang sudah diperoleh dan yang belum diperoleh.
+- Tampilkan deskripsi dan tanggal pencapaian.
+- Sediakan halaman khusus Achievement Gallery.
+
+Jangan memberikan badge hanya karena badge tersebut ditampilkan pada antarmuka.
+
+Semua achievement harus didasarkan pada data dan kriteria yang benar-benar diterapkan dalam aplikasi.
+
+---
+
+# 10. LIVE LEARNING MONITORING
+
+Buat modul pemantauan aktivitas pembelajaran untuk HR dan Manager.
+
+Tampilkan tabel atau dashboard yang berisi:
+- Nama karyawan.
+- ID karyawan.
+- Divisi.
+- Materi yang sedang dipelajari.
+- Waktu mulai sesi.
+- Durasi pembelajaran.
+- Status aktivitas.
+
+Gunakan status:
+- Sedang Belajar.
+- Selesai.
+- Tidak Aktif.
+
+Untuk kebutuhan prototype, simulasi aktivitas pembelajaran secara real-time menggunakan mock data dan application state.
+
+Ketika karyawan memulai atau mengakhiri sesi pembelajaran, tampilan monitoring harus mengikuti perubahan tersebut.
+
+Berikan keterangan bahwa fitur real-time pada prototype merupakan simulasi dan belum terhubung dengan backend produksi.
+
+Jangan menerapkan pemantauan yang invasif terhadap aktivitas perangkat karyawan. Sistem hanya boleh memantau aktivitas yang terjadi di dalam portal pembelajaran.
+
+---
+
+# 11. TOTAL LEARNING HOURS
+
+Buat sistem penghitungan dan visualisasi total jam belajar dalam tiga tingkatan.
+
+## A. INDIVIDU
+- Total jam belajar.
+- Jam belajar bulanan.
+- Jam belajar mingguan.
+- Jam belajar berdasarkan kompetensi.
+
+## B. DIVISI
+- Total jam belajar berdasarkan divisi.
+- Rata-rata jam belajar per karyawan aktif.
+- Perbandingan jam belajar antar divisi.
+
+## C. PERUSAHAAN
+- Total jam belajar seluruh perusahaan.
+- Rata-rata jam belajar per karyawan.
+- Tren jam belajar bulanan.
+
+## ATURAN PERHITUNGAN
+
+- Hitung durasi berdasarkan sesi pembelajaran yang tercatat.
+- Hindari penghitungan ganda pada sesi yang saling tumpang tindih.
+- Jangan menghitung waktu di luar sesi pembelajaran yang valid.
+- Tampilkan jam dan menit secara konsisten.
+- Bedakan durasi pembelajaran selesai dan durasi sesi yang sedang berjalan.
+
+---
+
+# 12. WEEKLY LEARNING ACTIVITY ANALYTICS
+
+Buat dashboard aktivitas pembelajaran mingguan.
+
+Tampilkan:
+- Jumlah sesi pembelajaran setiap minggu.
+- Jumlah karyawan aktif setiap minggu.
+- Rata-rata aktivitas pembelajaran per karyawan aktif.
+- Tren jam belajar mingguan.
+- Perbandingan aktivitas dengan minggu sebelumnya.
+
+Definisikan aktivitas pembelajaran sebagai sesi belajar yang tercatat dalam aplikasi.
+
+Membuka halaman utama portal saja tidak dihitung sebagai aktivitas pembelajaran.
+
+Gunakan grafik garis atau grafik batang untuk menampilkan tren aktivitas mingguan.
+
+Pastikan grafik memiliki label dan rentang tanggal yang jelas.
+
+---
+
+# 13. LEARNING ACTIVITY BY DIVISION
+
+Buat dashboard analitik aktivitas pembelajaran berdasarkan divisi.
+
+Gunakan contoh divisi berikut:
+- Human Resources.
+- Technology.
+- Marketing.
+- Finance.
+- Operations.
+- Business Development.
+- Corporate Communication.
+
+Tampilkan indikator berikut untuk setiap divisi:
+- Total karyawan.
+- Jumlah karyawan aktif belajar.
+- Tingkat partisipasi pembelajaran.
+- Rata-rata jam belajar per karyawan aktif.
+- Rata-rata materi yang diselesaikan per karyawan.
+- Tingkat pencapaian target bulanan.
+
+Sediakan visualisasi:
+- Perbandingan performa antar divisi.
+- Grafik tingkat partisipasi.
+- Perbandingan jam belajar.
+- Peringkat aktivitas pembelajaran divisi.
+
+Semua grafik dan indikator harus mengikuti periode laporan yang dipilih.
+
+Gunakan mock data yang konsisten di seluruh aplikasi.
+
+---
+
+# 14. AI LEARNING ASSISTANT
+
+Implementasikan AI Learning Assistant menggunakan Gemini API apabila tersedia.
+
+AI Assistant harus membantu karyawan memahami kebutuhan pengembangan kompetensi dan menemukan materi pembelajaran yang relevan.
+
+## A. REKOMENDASI PEMBELAJARAN PERSONAL
+
+AI harus memberikan rekomendasi berdasarkan:
+- Divisi karyawan.
+- Jabatan karyawan.
+- Riwayat pembelajaran.
+- Materi yang sudah diselesaikan.
+- Minat pembelajaran.
+- Kompetensi yang ingin dikembangkan.
+
+Rekomendasi harus mengacu pada materi yang benar-benar tersedia di katalog aplikasi.
+
+Jangan membuat judul materi fiktif atau menyatakan suatu materi tersedia apabila tidak terdapat dalam katalog.
+
+## B. BANTUAN PENGEMBANGAN KOMPETENSI
+
+Karyawan dapat bertanya, misalnya:
+- "Kompetensi apa yang perlu saya kembangkan untuk menghadapi kebutuhan industri tahun 2030?"
+- "Materi apa yang relevan untuk karyawan divisi Marketing?"
+- "Saya ingin meningkatkan kemampuan Data Analytics. Dari mana saya harus mulai?"
+- "Bantu saya menyusun rencana pembelajaran bulanan."
+
+## C. INDIVIDUAL DEVELOPMENT PLAN (IDP)
+
+AI dapat memberikan saran rencana pengembangan yang terdiri dari:
+- Tujuan pengembangan.
+- Kompetensi yang perlu ditingkatkan.
+- Rekomendasi materi.
+- Jadwal pembelajaran.
+- Hasil pembelajaran yang diharapkan.
+
+Karyawan harus dapat meninjau dan mengubah rekomendasi tersebut.
+
+## D. KETENTUAN KEAMANAN AI
+
+- Rekomendasi AI merupakan saran, bukan keputusan final.
+- Jangan mengarang data performa karyawan.
+- Jangan menampilkan informasi pribadi karyawan lain.
+- Jangan menggunakan informasi pribadi sensitif untuk membuat rekomendasi.
+- Apabila data tidak tersedia, jelaskan keterbatasannya.
+- Sediakan alternatif apabila Gemini API tidak tersedia.
+- Bedakan rekomendasi AI dengan data sistem yang telah terverifikasi.
+
+---
+
+# 15. DASHBOARD BERDASARKAN ROLE
+
+Buat dashboard berbeda untuk setiap jenis pengguna.
+
+## A. DASHBOARD EMPLOYEE
+
+Prioritaskan:
+- Sapaan dan identitas karyawan.
+- Target pembelajaran bulanan.
+- Progres pembelajaran.
+- Rekomendasi materi.
+- Materi yang sedang dipelajari.
+- Total jam belajar.
+- Achievement.
+- Riwayat aktivitas pembelajaran.
+
+## B. DASHBOARD MANAGER
+
+Prioritaskan:
+- Tingkat partisipasi pembelajaran tim.
+- Jumlah karyawan aktif belajar.
+- Total jam belajar tim.
+- Pencapaian target bulanan.
+- Progres pembelajaran anggota tim.
+- Perbandingan aktivitas anggota tim.
+- Karyawan yang membutuhkan dukungan pengembangan.
+
+## C. DASHBOARD HR
+
+Prioritaskan:
+- Total karyawan.
+- Jumlah karyawan aktif belajar.
+- Total jam belajar perusahaan.
+- Tingkat partisipasi pembelajaran bulanan.
+- Live learning monitoring.
+- Performa pembelajaran setiap divisi.
+- Pengelolaan katalog materi.
+- Pengelolaan target bulanan.
+- Pengelolaan achievement.
+- Laporan pembelajaran.
+
+## D. DASHBOARD CEO
+
+Prioritaskan:
+- Total jam belajar perusahaan.
+- Tingkat partisipasi pembelajaran.
+- Persentase pencapaian target bulanan.
+- Tren aktivitas pembelajaran mingguan.
+- Peringkat aktivitas pembelajaran divisi.
+- Insight strategis terkait pengembangan kompetensi.
+
+Setiap dashboard harus menggunakan sumber data yang sama dan menampilkan metrik yang konsisten.
+
+---
+
+# 16. DESAIN UI/UX DAN IDENTITAS VISUAL
+
+Rancang antarmuka aplikasi dengan konsep **Modern Enterprise SaaS**.
+
+Visual harus mencerminkan:
+- Profesionalisme.
+- Inovasi.
+- Teknologi.
+- Kepercayaan.
+- Pembelajaran berkelanjutan.
+- Kesederhanaan.
+
+## A. PALET WARNA
+
+Gunakan palet berikut secara konsisten:
+
+- Navy Utama: #142B4A
+- Biru Sekunder: #246BCE
+- Cyan Aksen: #35B6C9
+- Latar Belakang: #F5F7FA
+- Surface: #FFFFFF
+- Teks Utama: #172B4D
+- Teks Sekunder: #64748B
+- Success: #16A36A
+- Warning: #F0A43A
+- Error: #DC5353
+
+## B. TIPOGRAFI
+
+Gunakan Inter sebagai font utama.
+
+Terapkan hierarki tipografi yang konsisten, mudah dibaca, dan profesional.
+
+## C. STRUKTUR LAYOUT
+
+Gunakan:
+- Sidebar navigasi di sebelah kiri.
+- Top navigation bar.
+- Area konten dashboard.
+- Kartu informasi.
+- Tabel interaktif.
+- Grafik analitik.
+- Jarak antar elemen yang konsisten.
+- Layout responsif.
+
+## D. PRINSIP PENGALAMAN PENGGUNA
+
+- Hindari dashboard yang terlalu padat.
+- Hindari penggunaan gradient dan dekorasi berlebihan.
+- Gunakan tombol dan komponen formulir yang konsisten.
+- Berikan notifikasi setelah pengguna melakukan tindakan.
+- Pastikan informasi penting mudah ditemukan.
+- Pastikan tampilan menyesuaikan desktop, tablet, dan mobile.
+- Gunakan ikon yang relevan dan konsisten.
+
+Hasil desain harus terlihat seperti produk SaaS enterprise yang siap dipresentasikan kepada klien.
+
+---
+
+# 17. STRUKTUR NAVIGASI APLIKASI
+
+Implementasikan navigasi berdasarkan role.
+
+## EMPLOYEE
+- Dashboard.
+- Katalog Pembelajaran.
+- Pembelajaran Saya.
+- Target Pembelajaran.
+- Achievement.
+- AI Learning Assistant.
+- Profil Saya.
+
+## MANAGER
+- Dashboard.
+- Pembelajaran Tim.
+- Live Monitoring.
+- Analitik Pembelajaran.
+- Profil Saya.
+
+## HR / ADMINISTRATOR
+- Dashboard.
+- Manajemen Karyawan.
+- Manajemen Katalog Pembelajaran.
+- Target Pembelajaran.
+- Manajemen Achievement.
+- Live Monitoring.
+- Analitik Pembelajaran.
+- Laporan.
+- Pengaturan.
+
+## CEO / MANAGEMENT
+- Dashboard Eksekutif.
+- Performa Pembelajaran.
+- Analitik Divisi.
+- Laporan.
+- Profil Saya.
+
+Seluruh menu harus mengarah ke halaman yang benar-benar berfungsi.
+
+Jangan membuat tombol atau menu yang tidak memiliki fungsi.
+
+---
+
+# 18. MOCK DATA DAN AKUN DEMONSTRASI
+
+Buat lingkungan demonstrasi dengan minimal 30 karyawan fiktif yang tersebar di tujuh divisi.
+
+Sediakan akun contoh untuk setiap role:
+
+| Nama | Role | Divisi |
+|---|---|---|
+| Alex Pratama | Employee | Marketing |
+| Sarah Wijaya | Employee | Human Resources |
+| Daniel Putra | Manager | Technology |
+| Nadia Permata | Manager | Finance |
+| Maya Anggraini | HR Administrator | Human Resources |
+| Adrian Mahendra | CEO | Management |
+
+Gunakan informasi karyawan fiktif.
+
+Buat variasi data pembelajaran berupa:
+- Riwayat pembelajaran.
+- Status penyelesaian materi.
+- Total jam belajar.
+- Target bulanan.
+- Achievement.
+- Sesi pembelajaran aktif.
+- Penempatan divisi.
+
+Data harus konsisten secara internal.
+
+Contoh:
+- Karyawan yang menyelesaikan materi harus memiliki catatan pembelajaran.
+- Total jam belajar harus sesuai dengan durasi sesi.
+- Achievement harus sesuai dengan kriteria pencapaian.
+- Statistik divisi harus dihitung berdasarkan data karyawan.
+- Seluruh metrik dashboard harus menggunakan sumber data yang sama.
+
+Sediakan fitur pemilihan akun atau pergantian role untuk kebutuhan demonstrasi sehingga evaluator dapat mencoba seluruh role dengan mudah.
+
+Berikan keterangan bahwa fitur tersebut merupakan akses demonstrasi, bukan sistem autentikasi produksi.
+
+---
+
+# 19. STRUKTUR DATA DAN LOGIKA APLIKASI
+
+Buat struktur data yang konsisten untuk:
+- Karyawan.
+- Divisi.
+- Role pengguna.
+- Materi pembelajaran.
+- Sesi pembelajaran.
+- Progres pembelajaran.
+- Target bulanan.
+- Achievement.
+- Rekomendasi AI.
+- Individual Development Plan.
+
+Buat hubungan antarentitas dengan jelas.
+
+Contoh:
+- Setiap karyawan terdaftar dalam satu divisi.
+- Setiap materi terhubung dengan kategori kompetensi.
+- Setiap sesi pembelajaran terhubung dengan karyawan dan materi.
+- Setiap target pembelajaran terhubung dengan karyawan dan periode bulan.
+- Setiap achievement terhubung dengan karyawan dan kriteria pencapaian.
+
+Seluruh perhitungan dashboard harus berasal dari catatan data tersebut.
+
+Hindari penggunaan angka statistik yang ditulis secara manual dan tidak berubah ketika data aplikasi diperbarui.
+
+Gunakan satu sumber data utama untuk state aplikasi sejauh memungkinkan.
+
+---
+
+# 20. KEAMANAN DATA DAN RESPONSIBLE AI
+
+Terapkan prinsip berikut:
+
+1. Gunakan hanya data karyawan simulasi.
+2. Jangan meminta kredensial atau informasi HR yang sebenarnya.
+3. Terapkan hak akses berdasarkan role.
+4. Jadikan rekomendasi AI sebagai bahan pertimbangan.
+5. Libatkan manusia dalam keputusan penting terkait pengembangan karyawan.
+6. Hindari analitik yang dibuat-buat atau tidak memiliki dasar data.
+7. Berikan keterangan apabila fitur masih berupa simulasi.
+8. Jangan mengklaim fitur telah terhubung dengan backend produksi apabila belum diimplementasikan.
+
+---
+
+# 21. PENGUJIAN DAN VALIDASI KUALITAS
+
+Sebelum aplikasi dinyatakan selesai, lakukan pengujian berikut.
+
+## A. PENGUJIAN FUNGSIONAL
+
+Pastikan:
+- Pengguna dapat berpindah halaman.
+- Karyawan dapat mencari dan memfilter materi.
+- Karyawan dapat memulai dan menyelesaikan materi.
+- Progres pembelajaran berubah dengan benar.
+- Total jam belajar diperbarui.
+- Target bulanan diperbarui.
+- Achievement diberikan berdasarkan kriteria yang benar.
+- Live monitoring mengikuti sesi pembelajaran.
+- Analitik divisi dihitung dengan benar.
+- HR dapat mengelola materi.
+- Setiap role dapat mengakses dashboard yang sesuai.
+
+## B. PENGUJIAN AI
+
+Pastikan:
+- AI memberikan rekomendasi yang relevan.
+- Rekomendasi mengacu pada katalog yang tersedia.
+- AI tidak mengarang informasi karyawan.
+- Tersedia mekanisme alternatif ketika API tidak tersedia.
+
+## C. PENGUJIAN UI/UX
+
+Pastikan:
+- Seluruh halaman memiliki desain konsisten.
+- Grafik mudah dibaca.
+- Tabel mudah digunakan.
+- Layout responsif.
+- Loading dan error state berfungsi.
+- Tidak ada tombol yang tidak berfungsi.
+- Tidak ada tautan yang rusak.
+
+## D. VALIDASI DATA
+
+Pastikan:
+- Metrik dashboard dihitung berdasarkan data aplikasi.
+- Total jam belajar akurat.
+- Kriteria achievement konsisten.
+- Statistik divisi benar.
+- Hak akses pengguna diterapkan dalam prototype.
+
+Perbaiki seluruh masalah kritis sebelum aplikasi dipresentasikan.
+
+---
+
+# 22. TAHAPAN PENGEMBANGAN DAN KOLABORASI
+
+Bangun aplikasi melalui tahapan berikut.
+
+## TAHAP 1 — REQUIREMENT & PROJECT FOUNDATION
+
+Fokus:
+- Menganalisis kebutuhan klien.
+- Menentukan prioritas fitur.
+- Membuat arsitektur aplikasi.
+- Membuat design system.
+- Menentukan struktur data.
+- Membuat mock data.
+- Membuat akun demonstrasi.
+- Mengimplementasikan navigasi berdasarkan role.
+
+Keterlibatan divisi:
+- General Manager: menetapkan arah dan prioritas.
+- Marketing: menyusun kebutuhan bisnis dan pengguna.
+- Product & Technology: menentukan arsitektur teknis.
+- Creative & Design: menentukan arah desain.
+- Operations: memetakan alur proses.
+- Finance: mengevaluasi kebutuhan sumber daya.
+
+## TAHAP 2 — UI/UX & CORE LEARNING FEATURES
+
+Fokus:
+- Membuat katalog pembelajaran.
+- Membuat halaman detail dan pengalaman belajar.
+- Mengimplementasikan progres pembelajaran.
+- Mengimplementasikan target bulanan.
+- Mengimplementasikan total jam belajar.
+- Membuat dashboard dasar.
+
+Keterlibatan utama:
+- Creative & Design.
+- Product & Technology.
+- Operations.
+
+## TAHAP 3 — MANAGEMENT FEATURES
+
+Fokus:
+- Membuat dashboard Employee dan Manager.
+- Membuat dashboard HR.
+- Membuat dashboard CEO.
+- Mengimplementasikan live monitoring.
+- Membuat analitik mingguan.
+- Membuat analitik berdasarkan divisi.
+
+Keterlibatan utama:
+- Product & Technology.
+- Operations.
+- Creative & Design.
+
+## TAHAP 4 — ENGAGEMENT & AI
+
+Fokus:
+- Mengimplementasikan achievement.
+- Mengimplementasikan AI Learning Assistant.
+- Membuat rekomendasi pembelajaran personal.
+- Mengimplementasikan bantuan penyusunan IDP.
+
+Keterlibatan utama:
+- Product & Technology.
+- Marketing.
+- Operations.
+
+## TAHAP 5 — VALIDATION & REFINEMENT
+
+Fokus:
+- Menguji seluruh alur pengguna.
+- Memvalidasi perhitungan.
+- Menguji hak akses.
+- Memperbaiki bug.
+- Menyempurnakan UI/UX.
+- Memastikan seluruh modul terintegrasi.
+- Mengevaluasi kesesuaian hasil dengan kebutuhan klien.
+
+Keterlibatan:
+- Seluruh divisi.
+- General Manager memimpin evaluasi akhir.
+
+Jangan berhenti setelah membuat dashboard awal atau landing page.
+
+Jangan mengganti fitur yang seharusnya berfungsi dengan ilustrasi statis.
+
+Jangan membiarkan halaman penting kosong.
+
+Jangan membuat tombol yang tidak memiliki fungsi.
+
+Jika seluruh aplikasi terlalu besar untuk dikembangkan sekaligus, prioritaskan aplikasi inti yang benar-benar terintegrasi sebelum mengembangkan fitur tambahan.
+
+---
+
+# 23. INSTRUKSI KHUSUS PENGEMBANGAN DI GOOGLE AI STUDIO
+
+Ikuti ketentuan berikut selama proses pengembangan:
+
+1. Langsung implementasikan aplikasi berdasarkan spesifikasi ini.
+2. Jangan hanya memberikan penjelasan, dokumentasi, atau rancangan konseptual.
+3. Bangun seluruh halaman dan komponen aplikasi yang diperlukan.
+4. Pastikan navigasi, tombol, formulir, filter, dan interaksi dapat digunakan.
+5. Gunakan satu sumber data utama agar seluruh fitur saling terhubung.
+6. Jangan membuat data statistik yang tidak memiliki dasar.
+7. Gunakan mock data yang realistis dan konsisten.
+8. Prioritaskan fungsionalitas sebelum menambahkan dekorasi visual.
+9. Apabila terjadi error, identifikasi dan perbaiki sebelum melanjutkan.
+10. Jangan menghapus fitur yang sudah berfungsi ketika menambahkan fitur baru.
+11. Pastikan tampilan desktop menjadi prioritas utama untuk kebutuhan demonstrasi, tetapi tetap responsif pada perangkat lain.
+12. Jika integrasi Gemini API tidak tersedia, tetap sediakan AI Assistant dengan fallback yang jelas dan jangan mengklaim bahwa AI telah terhubung ke API.
+13. Berikan keterangan pada fitur yang masih disimulasikan.
+14. Pastikan aplikasi dapat dijalankan dan didemonstrasikan secara langsung.
+
+## PRIORITAS IMPLEMENTASI
+
+Urutkan prioritas pengembangan sebagai berikut:
+
+**Prioritas 1 — Core Application**
+- Sistem pengguna dan role.
+- Dashboard.
+- Katalog pembelajaran.
+- Course learning experience.
+- Target bulanan.
+- Total learning hours.
+
+**Prioritas 2 — Management & Analytics**
+- Live monitoring.
+- Achievement.
+- Weekly learning analytics.
+- Learning activity by division.
+- Dashboard HR dan CEO.
+
+**Prioritas 3 — AI & Enhancement**
+- AI Learning Assistant.
+- AI Learning Recommendation.
+- Individual Development Plan.
+- Penyempurnaan pengalaman pengguna.
+
+Jangan mengorbankan integrasi fitur utama demi menambahkan terlalu banyak fitur tambahan.
+
+---
+
+# 24. INSTRUKSI AKHIR
+
+Bangun aplikasi iLearn secara menyeluruh berdasarkan seluruh spesifikasi di atas.
+
+Hasil akhir harus berupa prototype portal e-Learning enterprise yang profesional, interaktif, responsif, dan dapat didemonstrasikan secara langsung kepada klien iMel Corp.
+
+Pastikan produk akhir memiliki:
+
+- Ekosistem pembelajaran digital terintegrasi.
+- Empat pengalaman pengguna berdasarkan role.
+- Katalog materi hard skills dan soft skills.
+- Target pembelajaran bulanan.
+- Sistem achievement.
+- Live learning monitoring.
+- Penghitungan total jam belajar.
+- Analitik aktivitas pembelajaran mingguan.
+- Analitik aktivitas pembelajaran berdasarkan divisi.
+- AI Learning Assistant.
+- Rekomendasi pembelajaran berbasis AI.
+- Implementasi responsible AI.
+- Konsistensi data antarfitur.
+- Navigasi dan interaksi yang berfungsi.
+- Desain profesional bergaya Modern Enterprise SaaS.
+
+**Jangan hanya menjelaskan bagaimana aplikasi seharusnya dibuat. Langsung bangun aplikasi beserta seluruh komponen, halaman, interaksi, dan logika fungsionalnya.**
+
+Prioritaskan kualitas fungsi, konsistensi data, kolaborasi antarfitur, dan pengalaman pengguna dibandingkan kompleksitas fitur yang tidak diperlukan.
+
+**Nama produk: iLearn by iMel Corp.**
+
+**Tagline: Learn Today, Lead Tomorrow.**
